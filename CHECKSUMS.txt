@@ -1,0 +1,11 @@
+# AuraOS (TV LIVE) v6.42 (versionCode 391) Checksums
+# Signing Certificate DN: CN=TV Live, OU=Personal, O=TVLive, L=Beijing, ST=Beijing, C=CN
+# Signing Certificate SHA-256: b190ba9193d71ea3e6d82d1fbf9b45a76de6969850d9393d5108071acb4a5874
+
+# SHA-256
+3e454ec338786c615e93512f2eb51de948826fda2ffdd257459dc5f1a3777a8f *TVLIVE-6.42-full.apk
+ed7a5081ad4e87f7f77051820282d0ab7de69b89b024443017849ea8a80071e *TVLIVE-6.42-lite.apk
+
+# MD5
+# 219ee7f7ad7b6a65a1836d84a4cffb26 *TVLIVE-6.42-full.apk
+# 21e4398102829cef8f98fe07db9862aa *TVLIVE-6.42-lite.apk
